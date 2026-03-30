@@ -1,6 +1,7 @@
 body {
     color: #ffffff;
-    background: url(../imagens/bg.JPG);
+    background: url(../imagens/bg.JPG) no-repeat center center fixed;
+    background-size: cover;
     font-family: "Roboto Mono", monospace;
     line-height: 1.4;
     padding: 32px 24px;
@@ -10,7 +11,7 @@ body {
     text-align: center;
     margin-bottom: 48px;
     position: relative;
-    z-index: 99;
+    z-index: 999;
 }
 
 .header h1 {
